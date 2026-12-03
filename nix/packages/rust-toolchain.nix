@@ -4,5 +4,5 @@
 
 fromToolchainFile {
   dir = ../..;
-  sha256 = "sha256-Apx4HO+Q9htIymZllVuVCzgHwZSuNU3wzf6W3QGOwXM=";
+  sha256 = "sha256-jv5VBz3H33VYdeDaOzd7rRKwXzbl60pkp/RJzhJGPbU=";
 }
