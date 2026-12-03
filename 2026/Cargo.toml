@@ -6,6 +6,7 @@ default-members = ["day-*"]
 
 [workspace.dependencies]
 nom = "8.0.0"
+glam = "0.34.3"
 tracing = "0.1.43"
 tracing-subscriber = { version = "0.3.22", features = ["fmt", "env-filter"] }
 miette = { version = "7.6", features = ["fancy"] }
