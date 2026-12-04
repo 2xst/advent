@@ -19,7 +19,7 @@ pub fn solve(input: &str) -> miette::Result<String> {
     let (_, map) = map
         .parse(input)
         .map_err(|err| miette!("{err}"))
-        .context("parse ingredients")?;
+        .context("parse map")?;
     let height = map.len();
     let width = map.first().map(|row| row.len()).unwrap_or(0);
     let origin_coordinates = (0..height)
