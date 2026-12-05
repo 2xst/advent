@@ -1,0 +1,17 @@
+[package]
+name = "day-05"
+version = "0.1.0"
+edition = "2024"
+
+# See more keys and their definitions at https://doc.rust-lang.org/cargo/reference/manifest.html
+
+[dependencies]
+nom.workspace = true
+tracing.workspace = true
+tracing-subscriber.workspace = true
+miette.workspace = true
+itertools.workspace = true
+tap.workspace = true
+
+[dev-dependencies]
+test-log.workspace = true
